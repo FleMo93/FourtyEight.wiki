@@ -1,23 +1,24 @@
 # Gegner
-Raumschiffe diverse typen
+* Raumschiffe diverse typen
 
 # Spieler
-Kapsel
+* Kapsel
 
 # Umgebung
-Steine
-Bäume
+* Steine
+* Bäume
 
 # Rohstoffe
-Stein (alle Gebäude)
-Eisen (Tor, Turm)
-Kristal diverse Typen (Türme)
-Kohle (Energie)
-[Energie]
+* Stein (alle Gebäude)
+* Eisen (Tor, Turm)
+* Kristal diverse Typen (Türme)
+* Kohle (Energie)
+* [Energie]
+
 
 # Gebäude
-Türme diverse Typen
-Mauern
-Tor
-Generator
-Extractor (alle Rohstoffe)
+* Türme diverse Typen
+* Mauern
+* Tor
+* Generator
+* Extractor (alle Rohstoffe)

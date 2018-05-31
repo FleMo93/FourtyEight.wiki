@@ -1,4 +1,10 @@
-1. Health
-2. Maximum Health
-3. Movement Speed
-4. 
+- Health
+- Maximum Health
+- Movement Speed
+- Iron
+- Iron to gain
+- Coal
+- Coal to gain
+- Stone
+- Stone to gain
+- Tick until gain

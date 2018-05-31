@@ -73,8 +73,7 @@ deals 5 dmg
 ## 5. User Interface
 The user interface is there to ensure the interface from the player to the game.
 ### 5.1 Main menue
-In the main menu, the player can make rough game settings, start the game or quit.
-3 Buttons:
+In the main menu, the player can make rough game settings, start the game or quit. The main menu offers the following navigation options:
 * Start Game
 * Options
 * Quit Game

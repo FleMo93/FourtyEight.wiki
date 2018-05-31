@@ -1,3 +1,6 @@
+Values in Document are subject to futher Balance, but are still important.
+
+
 # Game Design Document FourtyEight
 
 ## 1.Loop:

@@ -78,3 +78,5 @@ In the main menu, the player can make rough game settings, start the game or qui
 * Options
 * Quit Game
 ### 5.2 Ingame Interface
+
+Resourcen / Leben / Baumenü / Hauptmenü / Infoboxes of Objectes klicked

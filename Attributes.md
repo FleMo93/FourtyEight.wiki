@@ -7,4 +7,8 @@
 - Coal per second
 - Stone
 - Stone per second
+- Dida
+- Dida per second
+- Gale
+- Gale per second
 - Regeneration per second

@@ -13,3 +13,5 @@
 - Gale per second
 - Regeneration per second
 - Energy costs
+- Creates energy
+- Cost coal per second

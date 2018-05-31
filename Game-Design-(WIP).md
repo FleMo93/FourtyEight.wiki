@@ -1,7 +1,6 @@
-Game FourtyEight:
+# Game Design Document FourtyEight
 
-
-1.Loop:
+## 1.Loop:
 Player tries to survive vs Hordes of enemies by building Towers and Walls.
 Player has HP, when it reaches 0, the game ends.
 

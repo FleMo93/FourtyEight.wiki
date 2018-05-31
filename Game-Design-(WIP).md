@@ -71,5 +71,11 @@ Tries to reach player to deal damage, is ranged
 deals 5 dmg
 
 ## 5. User Interface
+The user interface is there to ensure the interface from the player to the game.
 ### 5.1 Main menue
+In the main menu, the player can make rough game settings, start the game or quit.
+3 Buttons:
+* Start Game
+* Options
+* Quit Game
 ### 5.2 Ingame Interface

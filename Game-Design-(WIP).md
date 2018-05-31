@@ -59,7 +59,6 @@ Placable only on special Map Tiles (findable in Tileset[x,y,0])
 Give periodic (10 full sec) income 
 size 1x1
 
-
 ## 6. Enemies:
 ### 6.1 hovering Box:
 Tries to reach the player to deal damage, is meele
@@ -71,3 +70,4 @@ Tries to reach player to deal damage, is ranged
 10hp
 deals 5 dmg
 
+## 5. User Interface

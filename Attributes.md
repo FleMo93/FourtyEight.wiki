@@ -12,4 +12,4 @@
 - Gale
 - Gale per second
 - Regeneration per second
-- Energy cost
+- Energy costs

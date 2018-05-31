@@ -71,3 +71,5 @@ Tries to reach player to deal damage, is ranged
 deals 5 dmg
 
 ## 5. User Interface
+### 5.1 Main menue
+### 5.2 Ingame Interface

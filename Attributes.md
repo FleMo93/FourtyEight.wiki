@@ -2,9 +2,9 @@
 - Maximum Health
 - Movement Speed
 - Iron
-- Iron to gain
+- Iron per second
 - Coal
-- Coal to gain
+- Coal per second
 - Stone
-- Stone to gain
-- Tick until gain
+- Stone per second
+- Regeneration per second

@@ -15,3 +15,5 @@
 - Energy costs
 - Creates energy
 - Cost coal per second
+- Fire rate
+- Range

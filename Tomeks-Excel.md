@@ -11,7 +11,7 @@
 # Rohstoffe
 * Stein (alle Gebäude)
 * Eisen (Tor, Turm)
-* Kristal diverse Typen (Türme)
+* Kristal diverse Typen [Dida/Gale] (Türme)
 * Kohle (Energie)
 * [Energie]
 
